@@ -12,7 +12,7 @@ Este projeto implementa recursos de acessibilidade como:
 ### 💻 Código HTML Completo:
 
 
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
